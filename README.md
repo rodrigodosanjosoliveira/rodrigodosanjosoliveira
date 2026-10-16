@@ -5,7 +5,7 @@
   <a href="https://linkedin.com/in/rodrigodosanjosoliveira"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://dev.to/rodrigodosanjosoliveira"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to" /></a>
   <a href="mailto:rodrigodosanjosoliveira@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/orodrygw"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
+  <a href="https://x.com/Rodrigo34126551"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
 </p>
 
 ---
@@ -15,7 +15,7 @@
 Engenheiro de Software com foco em **Backend de alta performance** e **Engenharia de IA Aplicada**. Construo sistemas escaláveis, ferramentas para desenvolvedores e arquiteturas de orquestração de agentes autônomos de IA com governança determinística.
 
 - 🎓 **Pós-Graduando em Engenharia de IA Aplicada**
-- 🤖 **Foco Atual:** Arquitetura de Agentes Autônomos (Google Antigravity), Guardrails de LLMs e Workflows Agenticos
+- 🤖 **Foco Atual:** Arquitetura de Agentes Autônomos (Google Antigravity), Guardrails de LLMs e Workflows Agênticos
 - 🐹 **Core Stack:** Go (1.24+), C#, .NET, PostgreSQL, Docker, Linux
 - 💬 Converse comigo sobre: **Arquitetura de Agentes de IA, Concorrência em Go, APIs REST e Design de Sistemas**
 
