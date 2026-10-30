@@ -45,6 +45,8 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 ### ✍️ Artigos & Publicações / Articles & Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Além dos Hooks: Como Construí uma Esteira de IA Autônoma sem "Fadiga de Confirmação" com Go e Antigravity](https://www.linkedin.com/pulse/al%C3%A9m-dos-hooks-como-constru%C3%AD-uma-esteira-de-ia-sem-fadiga-oliveira-kwmnf)
+- [O gargalo da IA não é gerar código, é governar: Como construí um pipeline determinístico com Go e Google Antigravity](https://www.linkedin.com/pulse/o-gargalo-da-ia-n%C3%A3o-%C3%A9-gerar-c%C3%B3digo-governar-como-um-com-oliveira-aihpf)
 - [Go e APIs REST: Standard Library ou Frameworks?](https://www.linkedin.com/pulse/go-e-apis-rest-standard-library-ou-frameworks-rodrigo-oliveira-1oywf)
 - [O Vírus da fadiga decisória (DFV)](https://www.linkedin.com/posts/activity-7334981118275870720-L4id?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAEp2DYBkSB-Upl_JZhkivdcw-iHETTjxoY)
 - [Contribute and unlock your domain](https://dev.to/rodrigodosanjosoliveira/contribute-and-unlock-your-domain-3lng)
