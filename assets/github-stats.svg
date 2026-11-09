@@ -1,0 +1,69 @@
+<svg width="467" height="195" viewBox="0 0 467 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId">
+  <title id="titleId">Rodrigo Oliveira's Engineering &amp; GitHub Stats</title>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #fe428e;
+    }
+    .stat {
+      font: 600 13.5px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #f8d847;
+    }
+    .val {
+      font: 700 13.5px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif;
+      fill: #a9fef7;
+    }
+    .rank-text {
+      font: 800 22px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #a9fef7;
+    }
+    .rank-sub {
+      font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #fe428e;
+    }
+  </style>
+
+  <!-- Card Background (Radical Theme) -->
+  <rect x="0.5" y="0.5" rx="6" height="194" width="466" fill="#141321" stroke="#2a283e" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="25" y="36" class="header">Rodrigo's Engineering &amp; GitHub Stats</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(25, 62)">
+    <text x="0" y="0" class="stat">🐹 Primary Stack:</text>
+    <text x="165" y="0" class="val">Go 1.24+ (Stdlib) &amp; C#/.NET</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(25, 90)">
+    <text x="0" y="0" class="stat">🛡️ AI Governance:</text>
+    <text x="165" y="0" class="val">pipeline-ai v0.10 &amp; Claude</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(25, 118)">
+    <text x="0" y="0" class="stat">🔌 Protocols &amp; Eval:</text>
+    <text x="165" y="0" class="val">MCP, Jev (System 1) &amp; DORA</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(25, 146)">
+    <text x="0" y="0" class="stat">✍️ Tech Publications:</text>
+    <text x="165" y="0" class="val">10+ Articles (DEV.to / LinkedIn)</text>
+  </g>
+
+  <!-- Row 5 -->
+  <g transform="translate(25, 174)">
+    <text x="0" y="0" class="stat">🧪 Quality Gates:</text>
+    <text x="165" y="0" class="val">TDD, Race Detector &amp; Fuzzing</text>
+  </g>
+
+  <!-- Right Rank / Badge Ring -->
+  <g transform="translate(405, 110)">
+    <circle cx="0" cy="0" r="40" stroke="#2a283e" stroke-width="6" fill="none" />
+    <circle cx="0" cy="0" r="40" stroke="#fe428e" stroke-width="6" fill="none" stroke-dasharray="220 251" stroke-linecap="round" transform="rotate(-90)" />
+    <text x="0" y="4" text-anchor="middle" class="rank-text">Go</text>
+    <text x="0" y="20" text-anchor="middle" class="rank-sub">AI + ARE</text>
+  </g>
+</svg>

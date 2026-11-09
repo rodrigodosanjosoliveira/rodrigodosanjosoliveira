@@ -70,6 +70,6 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 ### 📊 Estatísticas / GitHub Stats
 
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=rodrigodosanjosoliveira&show_icons=true&locale=en&theme=radical" alt="Rodrigo's GitHub stats" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rodrigodosanjosoliveira&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" />
+  <img align="center" src="./assets/github-stats.svg" alt="Rodrigo's GitHub stats" />
+  <img align="center" src="./assets/top-langs.svg" alt="Top Languages" />
 </p>

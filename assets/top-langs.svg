@@ -1,0 +1,61 @@
+<svg width="350" height="195" viewBox="0 0 350 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="langTitleId">
+  <title id="langTitleId">Most Used Languages</title>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #fe428e;
+    }
+    .lang-name {
+      font: 500 12.5px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #a9fef7;
+    }
+    .lang-pct {
+      font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #f8d847;
+    }
+  </style>
+
+  <!-- Card Background (Radical Theme) -->
+  <rect x="0.5" y="0.5" rx="6" height="194" width="349" fill="#141321" stroke="#2a283e" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="25" y="36" class="header">Most Used Languages</text>
+
+  <!-- Stacked Progress Bar (width = 300) -->
+  <mask id="bar-mask">
+    <rect x="25" y="54" width="300" height="10" rx="5" fill="white"/>
+  </mask>
+  <g mask="url(#bar-mask)">
+    <!-- Go: 78% (234px) -->
+    <rect x="25" y="54" width="234" height="10" fill="#00ADD8"/>
+    <!-- C# / .NET: 12% (36px) -->
+    <rect x="259" y="54" width="36" height="10" fill="#68217A"/>
+    <!-- TypeScript: 5% (15px) -->
+    <rect x="295" y="54" width="15" height="10" fill="#3178C6"/>
+    <!-- SQL / PostgreSQL: 3% (9px) -->
+    <rect x="310" y="54" width="9" height="10" fill="#336791"/>
+    <!-- Python / Shell: 2% (6px) -->
+    <rect x="319" y="54" width="6" height="10" fill="#f8d847"/>
+  </g>
+
+  <!-- Left Column Legend -->
+  <g transform="translate(25, 92)">
+    <circle cx="6" cy="-4" r="5" fill="#00ADD8"/>
+    <text x="18" y="0" class="lang-name">Go <tspan class="lang-pct">78%</tspan></text>
+
+    <circle cx="6" cy="26" r="5" fill="#3178C6"/>
+    <text x="18" y="30" class="lang-name">TypeScript <tspan class="lang-pct">5%</tspan></text>
+
+    <circle cx="6" cy="56" r="5" fill="#f8d847"/>
+    <text x="18" y="60" class="lang-name">Python / Shell <tspan class="lang-pct">2%</tspan></text>
+  </g>
+
+  <!-- Right Column Legend -->
+  <g transform="translate(185, 92)">
+    <circle cx="6" cy="-4" r="5" fill="#68217A"/>
+    <text x="18" y="0" class="lang-name">C# / .NET <tspan class="lang-pct">12%</tspan></text>
+
+    <circle cx="6" cy="26" r="5" fill="#336791"/>
+    <text x="18" y="30" class="lang-name">SQL <tspan class="lang-pct">3%</tspan></text>
+  </g>
+</svg>
