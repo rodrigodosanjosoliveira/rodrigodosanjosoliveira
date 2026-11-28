@@ -83,7 +83,5 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 ### 📊 Estatísticas / GitHub Stats
 
 <p align="center">
-  <img src="./assets/github-stats.svg" alt="Rodrigo's Engineering & GitHub Stats" height="190" />
-  &nbsp;&nbsp;
-  <img src="./assets/top-langs.svg" alt="Most Used Languages" height="190" />
+  <img src="./assets/profile-stats.svg" width="100%" alt="Rodrigo Oliveira — Engineering & GitHub Stats" />
 </p>
