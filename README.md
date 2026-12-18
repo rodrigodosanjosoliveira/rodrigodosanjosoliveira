@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rodrigo Oliveira</h1>
-<h3 align="center">Senior Software Engineer & Applied AI Engineer | Brazil</h3>
+<h3 align="center">Principal Software Engineer & Applied AI Engineer | Brazil</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/rodrigodosanjosoliveira"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -11,30 +11,30 @@
 
 ---
 
-### 🚀 Sobre Mim / About Me
+### 🚀 About Me
 
-Engenheiro de Software com foco em **Backend de alta performance** e **Engenharia de IA Aplicada (Agent Reliability Engineering)**. Construo sistemas escaláveis, ferramentas para desenvolvedores e arquiteturas de orquestração de agentes autônomos de IA com governança determinística, roteamento por *Thinking Tiers*, sensoriamento semântico calibrado e observabilidade DORA.
+Software engineer focused on **high-performance backend** and **Applied AI Engineering (Agent Reliability Engineering)**. I build scalable systems, developer tools, and autonomous AI agent orchestration architectures with deterministic governance, *Thinking Tier* routing, calibrated semantic sensing, and DORA observability.
 
-- 🎓 **Pós-Graduando em Engenharia de IA Aplicada**
-- 🤖 **Foco Atual:** Arquitetura de Agentes Autônomos (**Google Antigravity** & **Claude Code**), **Gemini 4 Hydrogen Tiers**, Servidores **MCP**, Sensoriamento Semântico (*System 1 / Jev*), Governança Anti-Overengineering (*Decision Ladder & Debt Ledger*) e Telemetria **DORA**
-- 🐹 **Core Stack:** Go (1.24+), C#, .NET 8, PostgreSQL, Docker, Linux
-- 💬 Converse comigo sobre: **Engenharia de Confiabilidade de Agentes (ARE), Concorrência e Performance em Go, Protocolo MCP, APIs REST e Design de Sistemas**
+- 🎓 **Postgraduate student in Applied AI Engineering** (Anhanguera/UniPDS, 2026–2027)
+- 🤖 **Current focus:** Autonomous agent architecture (**Google Antigravity** & **Claude Code**), **Gemini 4 Hydrogen Tiers**, **MCP** servers, semantic sensing (*System 1 / Jev*), anti-overengineering governance (*Decision Ladder & Debt Ledger*), and **DORA** telemetry
+- 🐹 **Core stack:** Go (1.24+), C#, .NET 8, PostgreSQL, Docker, Linux, AWS
+- 💬 Ask me about: **Agent Reliability Engineering (ARE), Go concurrency and performance, Model Context Protocol, REST APIs, and system design**
 
 ---
 
-### 🌟 Projetos em Destaque / Featured Projects
+### 🌟 Featured Projects
 
-| Projeto | Ecossistema | Descrição |
+| Project | Ecosystem | Description |
 | :--- | :--- | :--- |
-| 🛡️ **[pipeline-ai](https://github.com/rodrigodosanjosoliveira/pipeline-ai)**<br/>🌐 **[Guia Interativo](https://rodrigodosanjosoliveira.github.io/pipeline-ai)**<br/>[![GitHub Stars](https://img.shields.io/github/stars/rodrigodosanjosoliveira/pipeline-ai?style=flat-square&logo=github&label=Stars&color=fe428e)](https://github.com/rodrigodosanjosoliveira/pipeline-ai/stargazers) | `Go 1.24+` `Antigravity` `MCP` | Toolkit de governança determinística em Go puro (stdlib): 16 skills, Dual-Audience CLI (`-agent`, `--schema`), Bounded Output, roteamento **Gemini 4 Hydrogen**, sensor semântico **Jev** (*System 1* / preset *YAGNI*), **Debt Ledger** (`pipeline-ai debt`), motor **DORA Metrics** e dashboard interativo. |
-| 🤖 **[pipeline-ai-claude](https://github.com/rodrigodosanjosoliveira/pipeline-ai-claude)**<br/>[![GitHub Stars](https://img.shields.io/github/stars/rodrigodosanjosoliveira/pipeline-ai-claude?style=flat-square&logo=github&label=Stars&color=D97757)](https://github.com/rodrigodosanjosoliveira/pipeline-ai-claude/stargazers) | `Go 1.24+` `Claude Code` `MCP` | Toolkit e CLI (`pipeline-claude v1.3+`) para criar e governar projetos no **Claude Code** com subagentes, hooks *fail-closed*, proteção de caminhos sensíveis, validação de delivery e suporte a adoção incremental (`adopt`). |
-| 📦 **[sftpwrapper](https://github.com/rodrigodosanjosoliveira/sftpwrapper)**<br/>🔗 **[NuGet: SftpWrapper.Sdk](https://www.nuget.org/packages/SftpWrapper.Sdk/)** | `C#` `.NET 8` `NuGet` | SDK SFTP moderno para .NET 8 com resiliência nativa, injeção de dependência, *streams* zero-disk para transferência eficiente de arquivos e testes automatizados. |
-| 🔌 **[go-mcp-server-financeiro](https://github.com/rodrigodosanjosoliveira/go-mcp-server-financeiro)** | `Go` `MCP` `REST` | Servidor **Model Context Protocol (MCP)** em Go com registro dinâmico de ferramentas financeiras, integração com a API Alpha Vantage e exposição padronizada de metadados para agentes clientes. |
-| ⚡ **[cloud-metering-ingestor](https://github.com/rodrigodosanjosoliveira/cloud-metering-ingestor)** & **[relayqueue](https://github.com/rodrigodosanjosoliveira/relayqueue)** | `Go` `Concurrency` | Microsserviços em Go voltados para ingestão/agregação de pulsos de bilhetagem em nuvem e retransmissão eficiente de mensagens em fila com garantia de entrega ordenada. |
+| 🛡️ **[pipeline-ai](https://github.com/rodrigodosanjosoliveira/pipeline-ai)**<br/>🌐 **[Interactive Guide](https://rodrigodosanjosoliveira.github.io/pipeline-ai)**<br/>[![GitHub Stars](https://img.shields.io/github/stars/rodrigodosanjosoliveira/pipeline-ai?style=flat-square&logo=github&label=Stars&color=fe428e)](https://github.com/rodrigodosanjosoliveira/pipeline-ai/stargazers) | `Go 1.24+` `Antigravity` `MCP` | Deterministic governance toolkit in pure Go (stdlib only): 17 skills, dual-audience CLI (`-agent`, `--schema`), bounded output, **Gemini 4 Hydrogen** routing, **Jev** semantic sensor (*System 1* / *YAGNI* preset), **Debt Ledger** (`pipeline-ai debt`), per-agent file-pattern RBAC, hash-chained deny audit log, **DORA Metrics** engine, and interactive dashboard. |
+| 🤖 **[pipeline-ai-claude](https://github.com/rodrigodosanjosoliveira/pipeline-ai-claude)**<br/>[![GitHub Stars](https://img.shields.io/github/stars/rodrigodosanjosoliveira/pipeline-ai-claude?style=flat-square&logo=github&label=Stars&color=D97757)](https://github.com/rodrigodosanjosoliveira/pipeline-ai-claude/stargazers) | `Go 1.24+` `Claude Code` `MCP` | Toolkit and CLI (`pipeline-claude v1.3+`) to create and govern **Claude Code** projects with subagents, *fail-closed* hooks, sensitive-path protection, delivery validation, and incremental adoption support (`adopt`). |
+| 📦 **[sftpwrapper](https://github.com/rodrigodosanjosoliveira/sftpwrapper)**<br/>🔗 **[NuGet: SftpWrapper.Sdk](https://www.nuget.org/packages/SftpWrapper.Sdk/)** | `C#` `.NET 8` `NuGet` | Modern SFTP SDK for .NET 8 with native resilience, dependency injection, zero-disk *streams* for efficient file transfer, and automated tests. |
+| 🔌 **[go-mcp-server-financeiro](https://github.com/rodrigodosanjosoliveira/go-mcp-server-financeiro)** | `Go` `MCP` `REST` | **Model Context Protocol (MCP)** server in Go with dynamic registration of financial tools, Alpha Vantage API integration, and standardized metadata exposure for agent clients. |
+| ⚡ **[cloud-metering-ingestor](https://github.com/rodrigodosanjosoliveira/cloud-metering-ingestor)** & **[relayqueue](https://github.com/rodrigodosanjosoliveira/relayqueue)** | `Go` `Concurrency` | Go microservices for cloud metering pulse ingestion/aggregation and efficient queued message relay with ordered-delivery guarantees. |
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas / Tech Stack
+### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Go_1.24+-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
@@ -53,7 +53,11 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 
 ---
 
-### ✍️ Artigos & Publicações / Articles & Writing
+### ✍️ Articles & Writing
+
+#### 📚 Governing AI Agents — AWS Builder Center series
+1. [The AI Bottleneck Isn't Generating Code — It's Governing It](https://builder.aws.com/content/3NZnsADalrZ7JFZuusOiAvDH6mY/the-ai-bottleneck-isnt-generating-code-its-governing-it)
+2. [Beyond Hooks: Building an Autonomous AI Pipeline Without Confirmation Fatigue](https://builder.aws.com/content/3NfLqtNGCIpBIdLSzkJxDtGhDNt/beyond-hooks-building-an-autonomous-ai-pipeline-without-confirmation-fatigue)
 
 <!-- BLOG-POST-LIST:START -->
 #### 🌐 DEV Community (English)
@@ -67,11 +71,11 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 - [Reducing Garbage Collector Pressure in Golang](https://dev.to/rodrigodosanjosoliveira/reducing-garbage-collector-pressure-in-golang-1606)
 - [Contribute and unlock your domain](https://dev.to/rodrigodosanjosoliveira/contribute-and-unlock-your-domain-3lng)
 
-#### 🇧🇷 LinkedIn & Série Técnica em Português
-- [Gemini 4 Hydrogen na Prática: Roteamento por Thinking Tiers, Sensor Semântico Nativo e Telemetria DORA em Go Puro](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/artigos/artigo-gemini-4-hydrogen-pipeline-ai.md)
-- [O Paradoxo da Produtividade em IA: Decision Ladders, Debt Ledgers Determinísticos e Sensores YAGNI](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/artigos/artigo-governanca-anti-overengineering-yagni.md)
-- [System 1 vs. System 2 em Engenharia de IA: Sensores Semânticos Calibrados (Jev) em Go Puro](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/artigos/artigo-sensoriamento-semantico-jev.md)
-- [DORA Metrics para Agentes de IA: Motor de Telemetria e Observabilidade em Go para Esteiras Autônomas](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/artigos/artigo-dora-metrics-telemetria-ia.md)
+#### 🇧🇷 Technical series in Portuguese
+- [Gemini 4 Hydrogen na Prática: Roteamento por Thinking Tiers, Sensor Semântico Nativo e Telemetria DORA em Go Puro](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/articles/pt-br/artigo-gemini-4-hydrogen-pipeline-ai.md)
+- [O Paradoxo da Produtividade em IA: Decision Ladders, Debt Ledgers Determinísticos e Sensores YAGNI](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/articles/pt-br/artigo-governanca-anti-overengineering-yagni.md)
+- [System 1 vs. System 2 em Engenharia de IA: Sensores Semânticos Calibrados (Jev) em Go Puro](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/articles/pt-br/artigo-sensoriamento-semantico-jev.md)
+- [DORA Metrics para Agentes de IA: Motor de Telemetria e Observabilidade em Go para Esteiras Autônomas](https://github.com/rodrigodosanjosoliveira/pipeline-ai/blob/main/docs-ai/articles/pt-br/artigo-dora-metrics-telemetria-ia.md)
 - [Além dos Hooks: Como Construí uma Esteira de IA Autônoma sem "Fadiga de Confirmação" com Go e Antigravity](https://www.linkedin.com/pulse/al%C3%A9m-dos-hooks-como-constru%C3%AD-uma-esteira-de-ia-sem-fadiga-oliveira-kwmnf)
 - [O gargalo da IA não é gerar código, é governar: Como construí um pipeline determinístico com Go e Google Antigravity](https://www.linkedin.com/pulse/o-gargalo-da-ia-n%C3%A3o-%C3%A9-gerar-c%C3%B3digo-governar-como-um-com-oliveira-aihpf)
 - [Go e APIs REST: Standard Library ou Frameworks?](https://www.linkedin.com/pulse/go-e-apis-rest-standard-library-ou-frameworks-rodrigo-oliveira-1oywf)
@@ -80,7 +84,7 @@ Engenheiro de Software com foco em **Backend de alta performance** e **Engenhari
 
 ---
 
-### 📊 Estatísticas / GitHub Stats
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="./profile/stats.svg" alt="Rodrigo's GitHub Stats" height="180" />
